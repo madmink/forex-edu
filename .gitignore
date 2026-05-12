@@ -1,0 +1,42 @@
+# ── Binaries ──────────────────────────────────────────────────────────────────
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/build/
+/dist/
+
+# ── Go toolchain ───────────────────────────────────────────────────────────────
+*.test
+*.out
+coverage.out
+coverage.html
+cpu.prof
+mem.prof
+*.prof
+/vendor/
+
+# ── Config / secrets ──────────────────────────────────────────────────────────
+application_*.json
+*.env
+.env
+.env.*
+!.env.example
+application.json
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+!.idea/.gitignore
+*.iml
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs / temp ───────────────────────────────────────────────────────────────
+*.log
+/tmp/
+/temp/
